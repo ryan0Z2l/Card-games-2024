@@ -1,0 +1,8 @@
+# Build output and local toolchains (install MinGW-w64 separately)
+MinGW/
+allegro_mac/
+CardGame/obj/
+CardGame/bin/
+*.o
+*.exe
+allegro.log
